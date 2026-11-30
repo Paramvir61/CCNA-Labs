@@ -2,7 +2,7 @@
 
 Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA 200-301** exam, organized by exam domain. Each lab folder contains a README (objective, topology, addressing, configuration, verification, takeaways), a topology image, and the `.pkt` file.
 
-**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 19 of 49 labs documented
+**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 20 of 49 labs documented
 
 ## 2.0 Network Access
 
@@ -42,6 +42,7 @@ Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA
 | 04 | [Standard ACL](05-security-fundamentals/04-standard-acl/) | Numbered ACL, implicit deny, ACL placement | 2026-07-11 |
 | 05 | [Extended ACL](05-security-fundamentals/05-extended-acl/) | Protocol/port filtering, DHCP blocked by implicit deny (troubleshooting) | 2026-07-12 |
 | 06 | [DHCP Snooping](05-security-fundamentals/06-dhcp-snooping/) | Trusted/untrusted ports, rogue DHCP protection | 2026-08-11 |
+| 07 | [Port Security](05-security-fundamentals/07-port-security/) | Sticky MACs, maximum, violation modes, err-disabled recovery | 2026-08-21 |
 
 ## How to open the labs
 
